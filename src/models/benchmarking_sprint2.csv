@@ -1,0 +1,4 @@
+Modelo,MAE,RMSE,R2,CV_R2_5Fold,Meta_SMART
+Ridge Regression,15.8629,18.4331,0.0031,-0.0051,ABAIXO
+Random Forest Regressor,15.8816,18.4666,-0.0005,-0.0172,ABAIXO
+XGBoost Regressor (Champ),16.0777,18.7202,-0.0282,-0.0381,ABAIXO

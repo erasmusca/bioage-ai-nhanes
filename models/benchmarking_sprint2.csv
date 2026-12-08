@@ -1,0 +1,4 @@
+Modelo,MAE,RMSE,R2,CV_R2_5Fold,Meta_SMART
+Ridge Regression,13.4315,16.0619,0.1916,0.2183,ABAIXO
+Random Forest Regressor,4.5908,6.7961,0.8553,0.8123,ATINGIDA
+GradientBoosting (sklearn),7.865,10.0077,0.6862,0.6795,ABAIXO
